@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gregate Imóveis | Venda, Locação e Administração em Guarulhos</title>
+    <title>Gregate Imóveis | Venda, Locação e Administração</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -32,7 +32,6 @@
         }
     </script>
     <style>
-        /* Recorte diagonal curvo inspirado no banner de anúncio da Gregate */
         .hero-curve {
             clip-path: polygon(0 0, 56% 0, 44% 100%, 0% 100%);
         }
@@ -47,7 +46,7 @@
             -webkit-text-fill-color: transparent;
         }
         dialog::backdrop {
-            background: rgba(15, 12, 10, 0.78);
+            background: rgba(15, 12, 10, 0.80);
             backdrop-filter: blur(4px);
         }
     </style>
@@ -57,11 +56,9 @@
     <!-- CABEÇALHO -->
     <header class="sticky top-0 z-40 bg-darkbg/95 backdrop-blur-md border-b border-gold-500/25 shadow-lg">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-            <!-- Logo -->
+            <!-- Logo do Cliente -->
             <a href="#inicio" class="flex items-center gap-3 group">
-                <div class="w-11 h-11 rounded-full border-2 border-gold-400 flex items-center justify-center bg-darkcard group-hover:scale-105 transition">
-                    <span class="font-display text-xl font-bold gold-text-gradient leading-none">G</span>
-                </div>
+                <img src="img/logo.jpg" alt="Gregate Imóveis" class="h-12 w-12 rounded-full object-cover border border-gold-400/70 shadow-md group-hover:scale-105 transition">
                 <div class="leading-tight">
                     <span class="font-display text-2xl tracking-wider text-white block leading-none">GREGATE</span>
                     <span class="text-[10px] tracking-[0.28em] text-gold-400 uppercase font-semibold">Imóveis</span>
@@ -105,7 +102,7 @@
     <section id="inicio" class="relative bg-darkbg overflow-hidden min-h-[540px] lg:min-h-[600px] flex items-center">
         <!-- Imagem de fundo lado direito (Desktop) -->
         <div class="hidden lg:block absolute inset-y-0 right-0 w-[62%]">
-            <img id="heroSlideImg" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80" alt="Imóvel em destaque em Guarulhos" class="w-full h-full object-cover transition-opacity duration-500">
+            <img id="heroSlideImg" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80" alt="Imóvel em destaque" class="w-full h-full object-cover transition-opacity duration-500">
             <div class="absolute inset-0 bg-gradient-to-r from-darkbg via-darkbg/30 to-transparent"></div>
         </div>
 
@@ -121,15 +118,15 @@
         <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-20 w-full">
             <div class="max-w-xl">
                 <span class="inline-block bg-gold-400 text-darkbg text-xs font-extrabold uppercase tracking-widest px-4 py-1.5 rounded-full mb-5 shadow">
-                    Oportunidade Exclusiva • Guarulhos
+                    Oportunidade Exclusiva • Guarulhos &amp; Região
                 </span>
 
                 <h1 id="heroSlideTitle" class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold text-white uppercase leading-[1.05] mb-6">
-                    Venda, Locação &<br>
+                    Venda, Locação &amp;<br>
                     <span class="gold-text-gradient">Administração</span>
                 </h1>
 
-                <!-- Ícones de diferenciais no estilo do panfleto -->
+                <!-- Ícones de diferenciais -->
                 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-7 text-center sm:text-left">
                     <div class="flex flex-col items-center sm:items-start">
                         <div class="w-10 h-10 rounded-full border border-gold-400/50 bg-darkcard flex items-center justify-center text-gold-400 mb-2">
@@ -157,7 +154,7 @@
                     </div>
                 </div>
 
-                <!-- Selo em caixa dourada -->
+                <!-- Selo do Corretor -->
                 <div class="inline-flex items-center gap-3 border border-gold-400/60 bg-darkcard/90 rounded-lg px-4 py-2.5 mb-8">
                     <i class="fa-solid fa-award text-gold-400 text-2xl"></i>
                     <div class="text-xs leading-snug">
@@ -180,7 +177,7 @@
 
             <!-- Imagem Mobile -->
             <div class="lg:hidden mt-8 rounded-xl overflow-hidden border border-gold-500/30 shadow-xl">
-                <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80" alt="Imóvel em destaque em Guarulhos" class="w-full h-56 object-cover">
+                <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80" alt="Imóvel em destaque" class="w-full h-56 object-cover">
             </div>
         </div>
 
@@ -215,7 +212,7 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6 mb-10">
                 <div>
-                    <span class="text-gold-600 text-xs font-bold uppercase tracking-[0.2em]">Guarulhos e Região</span>
+                    <span class="text-gold-600 text-xs font-bold uppercase tracking-[0.2em]">Guarulhos &amp; Região</span>
                     <h2 class="font-display text-3xl sm:text-4xl font-bold text-darkbg uppercase mt-1">Nosso Portfólio</h2>
                 </div>
 
@@ -251,7 +248,7 @@
                 <span class="text-gold-600 text-xs font-bold uppercase tracking-[0.2em]">Quem Somos</span>
                 <h2 class="font-display text-3xl sm:text-4xl font-bold text-darkbg uppercase">Gregate Imóveis</h2>
                 <p class="text-stone-600 leading-relaxed">
-                    A <strong class="text-darkbg">Gregate Imóveis</strong> atua com foco em <strong>Venda, Locação e Administração de Imóveis</strong> na região de <strong>Guarulhos</strong>, oferecendo um atendimento próximo, técnico e transparente para quem busca comprar, vender, alugar ou administrar seu patrimônio com tranquilidade.
+                    A <strong class="text-darkbg">Gregate Imóveis</strong> atua com foco em <strong>Venda, Locação e Administração de Imóveis</strong> na região de <strong>Guarulhos</strong> e Grande São Paulo, oferecendo um atendimento próximo, técnico e transparente para quem busca comprar, vender, alugar ou administrar seu patrimônio com tranquilidade.
                 </p>
                 <p class="text-stone-600 leading-relaxed">
                     Sob a condução de <strong>Rodrigo Fernandes (CRECI 137980)</strong>, cada negociação é acompanhada de perto — desde a análise de mercado e seleção criteriosa das melhores oportunidades até a segurança jurídica do contrato e a preservação do imóvel no dia a dia.
@@ -278,9 +275,7 @@
 
             <div class="lg:col-span-5">
                 <div class="bg-darkbg rounded-2xl p-8 border-2 border-gold-500/40 text-center shadow-xl">
-                    <div class="w-24 h-24 mx-auto rounded-full border-2 border-gold-400 flex items-center justify-center bg-darkcard mb-5">
-                        <span class="font-display text-5xl font-bold gold-text-gradient">G</span>
-                    </div>
+                    <img src="logo.jpg" alt="Logo Gregate Imóveis" class="w-28 h-28 mx-auto rounded-full object-cover border-2 border-gold-400 mb-5 shadow-lg">
                     <h3 class="font-display text-3xl text-white uppercase tracking-wider">Gregate Imóveis</h3>
                     <p class="text-gold-400 text-xs uppercase tracking-[0.25em] mt-1 font-semibold">Venda • Locação • Administração</p>
                     <div class="my-6 h-px bg-gold-500/30"></div>
@@ -300,7 +295,7 @@
             <div class="text-center mb-10">
                 <span class="text-gold-400 text-xs font-bold uppercase tracking-[0.2em]">Atendimento Personalizado</span>
                 <h2 class="font-display text-3xl sm:text-4xl font-bold uppercase mt-1">Não encontrou o que procurava?</h2>
-                <p class="text-stone-300 text-sm mt-2">Descreva o imóvel ideal e o bairro em Guarulhos que procuramos para você.</p>
+                <p class="text-stone-300 text-sm mt-2">Descreva o imóvel ideal e o bairro que procuramos para você.</p>
             </div>
 
             <form onsubmit="sendSearchWhatsApp(event)" class="bg-darkcard border border-gold-500/25 rounded-2xl p-6 sm:p-8 shadow-2xl space-y-5">
@@ -339,9 +334,12 @@
     <!-- RODAPÉ -->
     <footer class="bg-[#0f0d0a] text-stone-400 border-t border-gold-500/20 py-10">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
-            <div class="text-center md:text-left">
-                <p class="font-display text-xl text-white tracking-wider uppercase">Gregate Imóveis</p>
-                <p class="text-xs text-stone-400 mt-1">Rodrigo Fernandes (Gregate) • CRECI: 137980</p>
+            <div class="flex items-center gap-3 text-center md:text-left">
+                <img src="img/logo.jpg" alt="Gregate Imóveis" class="w-10 h-10 rounded-full object-cover border border-gold-500/40">
+                <div>
+                    <p class="font-display text-xl text-white tracking-wider uppercase leading-none">Gregate Imóveis</p>
+                    <p class="text-xs text-stone-400 mt-1">Rodrigo Fernandes (Gregate) • CRECI: 137980</p>
+                </div>
             </div>
 
             <div class="flex flex-wrap items-center justify-center gap-6 text-sm">
@@ -394,22 +392,109 @@
         </div>
     </dialog>
 
+    <!-- MODAL (DIALOG) DE DETALHES DO IMÓVEL COM CARROSSEL -->
+    <dialog id="propertyModal" class="rounded-2xl p-0 bg-white text-stone-800 shadow-2xl w-[95%] max-w-4xl max-h-[90vh] overflow-y-auto border border-stone-200">
+        <div class="sticky top-0 z-10 bg-darkbg text-white px-5 py-3.5 flex items-center justify-between border-b border-gold-500/30">
+            <div class="flex items-center gap-2.5 min-w-0">
+                <span id="modalBadge" class="px-2.5 py-0.5 rounded bg-gold-500 text-darkbg text-[10px] font-extrabold uppercase tracking-wider shrink-0"></span>
+                <span id="modalCode" class="text-xs font-bold text-gold-300 tracking-wider shrink-0"></span>
+            </div>
+            <button onclick="closePropertyModal()" class="text-stone-300 hover:text-gold-400 transition text-xl px-1" aria-label="Fechar detalhes">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <!-- Carrossel de Imagens -->
+        <div class="relative bg-darkbg h-64 sm:h-96 flex items-center justify-center overflow-hidden">
+            <img id="modalCarouselImg" src="" alt="Foto do imóvel" class="w-full h-full object-contain transition-opacity duration-300">
+            
+            <button id="modalPrevBtn" onclick="prevModalImg()" class="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-darkbg/75 border border-gold-400/50 text-gold-300 hover:bg-gold-500 hover:text-darkbg flex items-center justify-center transition" aria-label="Foto anterior">
+                <i class="fa-solid fa-chevron-left"></i>
+            </button>
+            <button id="modalNextBtn" onclick="nextModalImg()" class="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-darkbg/75 border border-gold-400/50 text-gold-300 hover:bg-gold-500 hover:text-darkbg flex items-center justify-center transition" aria-label="Próxima foto">
+                <i class="fa-solid fa-chevron-right"></i>
+            </button>
+
+            <span id="modalCounter" class="absolute bottom-3 right-3 px-3 py-1 rounded-full bg-darkbg/80 text-white text-xs font-semibold border border-gold-400/30">
+                1 / 1
+            </span>
+        </div>
+
+        <!-- Miniaturas do Carrossel -->
+        <div id="modalThumbs" class="flex gap-2 overflow-x-auto px-5 py-3 bg-stone-100 border-b border-stone-200"></div>
+
+        <!-- Informações do Imóvel -->
+        <div class="p-6 space-y-5">
+            <div>
+                <h2 id="modalTitle" class="font-display text-2xl sm:text-3xl font-bold text-darkbg uppercase leading-tight"></h2>
+                <p id="modalCondo" class="text-sm font-semibold text-gold-700 mt-1"></p>
+                <p id="modalAddress" class="text-xs sm:text-sm text-stone-500 mt-1 flex items-center gap-1.5">
+                    <i class="fa-solid fa-location-dot text-gold-500"></i>
+                    <span></span>
+                </p>
+            </div>
+
+            <!-- Caixa de Valor -->
+            <div class="p-4 rounded-xl bg-cream border border-stone-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div>
+                    <p id="modalFinalidadeLabel" class="text-[11px] uppercase tracking-wider text-stone-500 font-bold"></p>
+                    <p id="modalPrice" class="font-display text-3xl font-bold text-darkbg"></p>
+                    <p id="modalExtraCosts" class="text-xs text-stone-500 mt-0.5"></p>
+                </div>
+                <a id="modalWhatsappBtn" href="#" target="_blank" class="px-6 py-3 rounded-lg bg-gold-500 hover:bg-gold-400 text-darkbg font-bold text-sm uppercase tracking-wide transition flex items-center justify-center gap-2 shadow">
+                    <i class="fa-brands fa-whatsapp text-lg"></i> Tenho Interesse
+                </a>
+            </div>
+
+            <!-- Grade de Especificações -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-center">
+                <div class="p-3 rounded-lg border border-stone-200 bg-white">
+                    <p class="text-[10px] uppercase tracking-wider text-stone-400 font-bold">Área Útil</p>
+                    <p id="modalArea" class="text-sm font-bold text-darkbg mt-0.5"></p>
+                </div>
+                <div class="p-3 rounded-lg border border-stone-200 bg-white">
+                    <p class="text-[10px] uppercase tracking-wider text-stone-400 font-bold">Quartos</p>
+                    <p id="modalQuartos" class="text-sm font-bold text-darkbg mt-0.5"></p>
+                </div>
+                <div class="p-3 rounded-lg border border-stone-200 bg-white">
+                    <p class="text-[10px] uppercase tracking-wider text-stone-400 font-bold">Banheiros</p>
+                    <p id="modalBanheiros" class="text-sm font-bold text-darkbg mt-0.5"></p>
+                </div>
+                <div class="p-3 rounded-lg border border-stone-200 bg-white">
+                    <p class="text-[10px] uppercase tracking-wider text-stone-400 font-bold">Vagas</p>
+                    <p id="modalVagas" class="text-sm font-bold text-darkbg mt-0.5"></p>
+                </div>
+            </div>
+
+            <!-- Descrição Completa -->
+            <div>
+                <h3 class="font-display text-lg uppercase text-darkbg tracking-wide mb-2">Descrição Completa</h3>
+                <p id="modalDesc" class="text-sm text-stone-600 leading-relaxed whitespace-pre-line"></p>
+            </div>
+        </div>
+    </dialog>
+
     <script>
-        // Dados de exemplo dos imóveis em Guarulhos
+        // Dados dos imóveis (com o imóvel real do Condomínio Residencial Meu Lar - Construtora Cury)
         const properties = [
             {
                 code: "GR0001",
                 destaque: true,
                 finalidade: "LOCAÇÃO",
                 tipo: "APARTAMENTO",
-                titulo: "Apartamento no Meu Lar Cury — 2º Andar Vista Livre",
-                bairro: "Vila Augusta, Guarulhos",
+                titulo: "Apartamento no Condomínio Residencial Meu Lar — Cury",
+                condominio: "Condomínio Residencial Meu Lar • Construtora Cury",
+                bairro: "Jd. São Luís, Jandira - SP",
+                endereco: "Rua Manoel Alves Garcia, nº 201 — Jd. São Luís, Jandira - SP | CEP 06618-010",
                 area: "45 m²",
                 quartos: 2,
                 banheiros: 1,
                 vagas: 1,
                 preco: "R$ 1.850,00 / mês",
-                img: "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=900&q=80"
+                custosExtras: "Consulte valores de condomínio e IPTU • Contrato 30 meses / carência 12 meses",
+                descricao: "Apartamento no Condomínio Residencial Meu Lar (Construtora Cury), 2º andar com vista livre, sol da manhã, excelente iluminação natural e incidência de umidade zero.\n\nConta com piso laminado, cozinha planejada com pia estendida, gabinete e armários superiores, banheiro com box de vidro, gabinete e espelho, além de 1 vaga de garagem.\n\nImportante: móveis modulares, linha branca e objetos não fazem parte do pacote.",
+                img: "4.jpeg",
+                galeria: ["1.jpeg", "2.jpeg", "3.jpeg", "4.jpeg", "5.jpeg", "6.jpeg"]
             },
             {
                 code: "GR0002",
@@ -417,13 +502,21 @@
                 finalidade: "VENDA",
                 tipo: "CASA",
                 titulo: "Sobrado Moderno com 3 Suítes e Área Gourmet",
-                bairro: "Parque Renato Maia, Guarulhos",
+                condominio: "Residencial Renato Maia",
+                bairro: "Parque Renato Maia, Guarulhos - SP",
+                endereco: "Parque Renato Maia, Guarulhos - SP",
                 area: "185 m²",
                 quartos: 3,
                 banheiros: 4,
                 vagas: 2,
                 preco: "R$ 980.000,00",
-                img: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=900&q=80"
+                custosExtras: "Aceita financiamento bancário",
+                descricao: "Sobrado amplo com excelente padrão de acabamento, 3 suítes, sala para dois ambientes, cozinha integrada à área gourmet e 2 vagas de garagem.",
+                img: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=900&q=80",
+                galeria: [
+                    "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1000&q=80",
+                    "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=80"
+                ]
             },
             {
                 code: "GR0003",
@@ -431,13 +524,20 @@
                 finalidade: "LOCAÇÃO",
                 tipo: "COMERCIAL",
                 titulo: "Conjunto Comercial Pronto para Escritório no Centro",
-                bairro: "Centro, Guarulhos",
+                condominio: "Edifício Corporativo Centro",
+                bairro: "Centro, Guarulhos - SP",
+                endereco: "Centro, Guarulhos - SP",
                 area: "92 m²",
                 quartos: 0,
                 banheiros: 2,
                 vagas: 2,
                 preco: "R$ 4.200,00 / mês",
-                img: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=80"
+                custosExtras: "Consulte taxa condominial e IPTU",
+                descricao: "Conjunto comercial bem localizado no centro de Guarulhos, ideal para escritórios, clínicas ou consultórios. Fácil acesso às principais avenidas.",
+                img: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=80",
+                galeria: [
+                    "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1000&q=80"
+                ]
             },
             {
                 code: "GR0004",
@@ -445,13 +545,20 @@
                 finalidade: "VENDA",
                 tipo: "APARTAMENTO",
                 titulo: "Apartamento com Varanda Gourmet próximo ao Bosque Maia",
-                bairro: "Jardim Maia, Guarulhos",
+                condominio: "Condomínio Parque Maia",
+                bairro: "Jardim Maia, Guarulhos - SP",
+                endereco: "Jardim Maia, Guarulhos - SP",
                 area: "78 m²",
                 quartos: 2,
                 banheiros: 2,
                 vagas: 2,
                 preco: "R$ 590.000,00",
-                img: "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=900&q=80"
+                custosExtras: "Condomínio completo com lazer",
+                descricao: "Apartamento em excelente localização próximo ao Bosque Maia, com 2 dormitórios, varanda gourmet envidraçada e 2 vagas cobertas.",
+                img: "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=900&q=80",
+                galeria: [
+                    "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1000&q=80"
+                ]
             },
             {
                 code: "GR0005",
@@ -459,13 +566,20 @@
                 finalidade: "LOCAÇÃO",
                 tipo: "APARTAMENTO",
                 titulo: "Apartamento Planejado com Cozinha Equipada e Sol da Manhã",
-                bairro: "Macedo, Guarulhos",
+                condominio: "Residencial Macedo",
+                bairro: "Macedo, Guarulhos - SP",
+                endereco: "Macedo, Guarulhos - SP",
                 area: "54 m²",
                 quartos: 2,
                 banheiros: 1,
                 vagas: 1,
                 preco: "R$ 2.100,00 / mês",
-                img: "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80"
+                custosExtras: "Fácil acesso à Rod. Presidente Dutra",
+                descricao: "Apartamento com ótimo acabamento, armários planejados e boa incidência solar no bairro Macedo.",
+                img: "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80",
+                galeria: [
+                    "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1000&q=80"
+                ]
             },
             {
                 code: "GR0006",
@@ -473,13 +587,20 @@
                 finalidade: "VENDA",
                 tipo: "CASA",
                 titulo: "Casa Térrea Reformada com Quintal e Edícula",
-                bairro: "Vila Galvão, Guarulhos",
+                condominio: "Imóvel Independente",
+                bairro: "Vila Galvão, Guarulhos - SP",
+                endereco: "Vila Galvão, Guarulhos - SP",
                 area: "140 m²",
                 quartos: 3,
                 banheiros: 2,
                 vagas: 2,
                 preco: "R$ 650.000,00",
-                img: "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=900&q=80"
+                custosExtras: "Documentação em ordem",
+                descricao: "Casa térrea recém-reformada, quintal amplo nos fundos com edícula, 3 dormitórios e 2 vagas de garagem.",
+                img: "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=900&q=80",
+                galeria: [
+                    "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1000&q=80"
+                ]
             }
         ];
 
@@ -487,7 +608,7 @@
         const heroSlides = [
             {
                 img: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80",
-                title: 'Venda, Locação &<br><span class="gold-text-gradient">Administração</span>'
+                title: 'Venda, Locação &amp;<br><span class="gold-text-gradient">Administração</span>'
             },
             {
                 img: "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1400&q=80",
@@ -525,11 +646,14 @@
                 : (p.finalidade === 'VENDA' ? 'bg-darkbg text-gold-300' : 'bg-white text-darkbg');
 
             return `
-                <article class="bg-white rounded-2xl overflow-hidden border border-stone-200 shadow-sm hover:shadow-xl transition group flex flex-col">
-                    <div class="relative h-52 overflow-hidden">
+                <article onclick="openPropertyModal('${p.code}')" class="cursor-pointer bg-white rounded-2xl overflow-hidden border border-stone-200 shadow-sm hover:shadow-xl transition group flex flex-col">
+                    <div class="relative h-52 overflow-hidden bg-darkbg">
                         <img src="${p.img}" alt="${p.titulo}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                         <span class="absolute top-3 left-3 px-3 py-1 rounded text-[11px] font-extrabold uppercase tracking-wider shadow ${badgeClass}">
                             ${badgeText}
+                        </span>
+                        <span class="absolute bottom-2 right-2 px-2 py-0.5 rounded bg-darkbg/75 text-white text-[10px] font-semibold">
+                            <i class="fa-regular fa-images mr-1"></i>${p.galeria.length}
                         </span>
                     </div>
                     <div class="p-5 flex-1 flex flex-col">
@@ -551,9 +675,9 @@
 
                         <div class="mt-auto flex items-center justify-between gap-2">
                             <span class="font-display text-xl font-bold text-darkbg">${p.preco}</span>
-                            <a href="https://wa.me/5511987155815?text=${encodeURIComponent('Olá Rodrigo! Tenho interesse no imóvel ' + p.code + ' (' + p.titulo + ').')}" target="_blank" class="px-3.5 py-2 rounded-lg bg-darkbg hover:bg-gold-500 text-gold-300 hover:text-darkbg text-xs font-bold transition flex items-center gap-1.5">
-                                <i class="fa-brands fa-whatsapp"></i> Contato
-                            </a>
+                            <span class="px-3.5 py-2 rounded-lg bg-darkbg group-hover:bg-gold-500 text-gold-300 group-hover:text-darkbg text-xs font-bold transition flex items-center gap-1.5">
+                                Ver detalhes <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                            </span>
                         </div>
                     </div>
                 </article>
@@ -588,6 +712,97 @@
             document.getElementById('filterTipo').value = 'todos';
             renderProperties();
         }
+
+        // Modal de Detalhes do Imóvel + Carrossel
+        const propertyModal = document.getElementById('propertyModal');
+        let currentProperty = null;
+        let currentModalImgIdx = 0;
+
+        function openPropertyModal(code) {
+            const p = properties.find(item => item.code === code);
+            if (!p) return;
+            currentProperty = p;
+            currentModalImgIdx = 0;
+
+            document.getElementById('modalBadge').textContent = p.finalidade;
+            document.getElementById('modalCode').textContent = `CÓDIGO: ${p.code} • ${p.tipo}`;
+            document.getElementById('modalTitle').textContent = p.titulo;
+            document.getElementById('modalCondo').textContent = p.condominio || '';
+            document.getElementById('modalAddress').querySelector('span').textContent = p.endereco || p.bairro;
+            document.getElementById('modalFinalidadeLabel').textContent = p.finalidade === 'VENDA' ? 'VALOR DE VENDA' : 'VALOR DE LOCAÇÃO';
+            document.getElementById('modalPrice').textContent = p.preco;
+            document.getElementById('modalExtraCosts').textContent = p.custosExtras || '';
+            document.getElementById('modalArea').textContent = p.area;
+            document.getElementById('modalQuartos').textContent = p.quartos;
+            document.getElementById('modalBanheiros').textContent = p.banheiros;
+            document.getElementById('modalVagas').textContent = p.vagas;
+            document.getElementById('modalDesc').textContent = p.descricao || '';
+
+            const waMsg = `Olá Rodrigo! Tenho interesse no imóvel ${p.code} (${p.titulo}).`;
+            document.getElementById('modalWhatsappBtn').href = `https://wa.me/5511987155815?text=${encodeURIComponent(waMsg)}`;
+
+            // Miniaturas
+            const thumbsContainer = document.getElementById('modalThumbs');
+            thumbsContainer.innerHTML = p.galeria.map((src, idx) => `
+                <button onclick="setModalImg(${idx})" class="thumb-btn shrink-0 w-16 h-12 rounded-md overflow-hidden border-2 transition ${idx === 0 ? 'border-gold-500' : 'border-transparent opacity-60 hover:opacity-100'}">
+                    <img src="${src}" alt="Miniatura ${idx + 1}" class="w-full h-full object-cover">
+                </button>
+            `).join('');
+
+            const hasMultiple = p.galeria.length > 1;
+            document.getElementById('modalPrevBtn').style.display = hasMultiple ? 'flex' : 'none';
+            document.getElementById('modalNextBtn').style.display = hasMultiple ? 'flex' : 'none';
+
+            updateModalCarousel();
+            propertyModal.showModal();
+        }
+
+        function updateModalCarousel() {
+            if (!currentProperty) return;
+            const total = currentProperty.galeria.length;
+            const imgEl = document.getElementById('modalCarouselImg');
+            imgEl.style.opacity = 0;
+            setTimeout(() => {
+                imgEl.src = currentProperty.galeria[currentModalImgIdx];
+                imgEl.style.opacity = 1;
+            }, 120);
+            document.getElementById('modalCounter').textContent = `${currentModalImgIdx + 1} / ${total}`;
+
+            document.querySelectorAll('.thumb-btn').forEach((btn, idx) => {
+                if (idx === currentModalImgIdx) {
+                    btn.classList.add('border-gold-500');
+                    btn.classList.remove('border-transparent', 'opacity-60');
+                } else {
+                    btn.classList.remove('border-gold-500');
+                    btn.classList.add('border-transparent', 'opacity-60');
+                }
+            });
+        }
+
+        function nextModalImg() {
+            if (!currentProperty) return;
+            currentModalImgIdx = (currentModalImgIdx + 1) % currentProperty.galeria.length;
+            updateModalCarousel();
+        }
+
+        function prevModalImg() {
+            if (!currentProperty) return;
+            currentModalImgIdx = (currentModalImgIdx - 1 + currentProperty.galeria.length) % currentProperty.galeria.length;
+            updateModalCarousel();
+        }
+
+        function setModalImg(idx) {
+            currentModalImgIdx = idx;
+            updateModalCarousel();
+        }
+
+        function closePropertyModal() {
+            propertyModal.close();
+        }
+
+        propertyModal.addEventListener('click', (e) => {
+            if (e.target === propertyModal) closePropertyModal();
+        });
 
         // Mobile Menu
         function toggleMobileMenu() {
